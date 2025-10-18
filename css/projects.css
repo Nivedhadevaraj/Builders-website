@@ -1,0 +1,120 @@
+/*navbar*/
+.navbar{
+    display:flex;
+    flex-direction:row;
+    gap:250px;
+    background-color: #05496B;
+      padding:10px;
+}
+.bar{
+    display:flex;
+    flex-direction:row;
+    gap:50px;
+}
+.bar a{
+    text-decoration: none;
+    color:white;
+    margin-top:10px;
+    font-size:20px;
+}
+@media(max-width:767px){
+    .navbar{
+        gap:50px;
+    }
+    .bar{
+        gap:20px;
+    }
+    .bar a{
+        font-size:15px;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .navbar{
+        gap:100px;
+        }
+        .bar{
+            gap:30px;
+        }
+}
+/*second page-image*/
+.image img{
+    margin:50px;
+    width:1200px;
+    height:500px;
+}
+.image{
+    width:100%;
+}
+@media(max-width:767px){
+    .image img{
+        width:600px;
+        height:300px;
+    }
+    .image{
+        width:100%;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .image img{
+        width:900px;
+        height:400px;
+    }
+    .image{
+        width:100%;
+    }
+}
+/*main page*/
+.mainpage{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-top:50px;
+}
+.pro img{
+    width:500px;
+    height:400px;
+    margin-left:100px;
+}
+.pro h1{
+    font-size:2rem;
+    text-align:center; 
+}
+.pro a{
+    text-decoration:none;
+}
+@media(max-width:767px){
+    .mainpage{
+        grid-template-columns: repeat(1,1fr);
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .pro img{
+        width:300px;
+        height:300px;
+    }
+}
+/*last page*/
+.lastpage{
+    display:flex;
+    flex-direction:row;
+    gap:70px;
+    border:1px solid black;
+    background-color: #05496B;
+    color:white;
+    margin:50px;
+    padding:30px;
+    line-height:30px;
+    font-size:20px;
+}
+@media(max-width:767px){
+    .lastpage{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .lastpage{
+        gap:30px;
+        font-size:15px;
+    }
+}
+

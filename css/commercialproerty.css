@@ -1,0 +1,128 @@
+/*navbar*/
+.navbar{
+    display:flex;
+    flex-direction:row;
+    gap:250px;
+    background-color: #05496B;
+      padding:10px;
+}
+.bar{
+    display:flex;
+    flex-direction:row;
+    gap:50px;
+}
+.bar a{
+    text-decoration: none;
+    color:white;
+    margin-top:10px;
+    font-size:20px;
+}
+@media(max-width:767px){
+    .navbar{
+        gap:50px;
+    }
+    .bar{
+        gap:20px;
+    }
+    .bar a{
+        font-size:15px;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .navbar{
+        gap:100px;
+        }
+        .bar{
+            gap:30px;
+        }
+}
+/*second page-image*/
+.image img{
+    margin:50px;
+    width:1200px;
+    height:500px;
+}
+.image{
+    width:100%;
+}
+@media(max-width:767px){
+    .image img{
+        width:600px;
+        height:300px;
+    }
+    .image{
+        width:100%;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .image img{
+        width:900px;
+        height:400px;
+    }
+    .image{
+        width:100%;
+    }
+}
+/*detail of property*/
+.propertydetail{
+    border:1px solid grey;
+    box-shadow:2px 3px 4px grey;
+    border-radius:10px;
+    padding:50px;
+    margin:30px;
+}
+.photos{
+    display:flex;
+    flex-direction:row;
+    gap:20px;
+}
+.photos img{
+    border-radius:10px;
+    width:700px;
+    height:600px;
+}
+.next{
+    display:flex;
+    flex-direction:row;
+    gap:800px;
+}
+.next button{
+    width:150px;
+    height:30px;
+    margin:30px;
+    font-size:20px;
+}
+.sub{
+    display:flex;
+    flex-direction:column;gap:10px;
+}
+.sub img{
+    width:400px;
+    height:290px;
+}
+/*last page*/
+.lastpage{
+    display:flex;
+    flex-direction:row;
+    gap:70px;
+    border:1px solid black;
+    background-color: #05496B;
+    color:white;
+    margin:50px;
+    padding:30px;
+    line-height:30px;
+    font-size:20px;
+}
+@media(max-width:767px){
+    .lastpage{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+@media(min-width:767px) and (max-width:1024px){
+    .lastpage{
+        gap:30px;
+        font-size:15px;
+    }
+}
+
